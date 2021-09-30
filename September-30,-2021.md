@@ -17,3 +17,8 @@
 * **Did:** Worked on p2 and did some ADM studying
 * **Struggles:** Getting value from picklist
 * **Plans for Today:** Continue working on p2, work on portfolio
+
+### Shiori
+* **Did:** Worked on p2 and did some ADM studying
+* **Struggles:** Getting form to display correctly
+* **Plans for Today:** Continue working on p2, work on portfolio
