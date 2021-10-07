@@ -1,6 +1,7 @@
 Welcome to the Project_2_Unity wiki!
 ## Meeting Notes:
 ### Week 8
+* [October 7, 2021](https://github.com/RevatureSFNTraining/Project_2_Unity/wiki/October-7,-2021)
 * [October 6, 2021](https://github.com/RevatureSFNTraining/Project_2_Unity/wiki/October-6,-2021)
 * [October 5, 2021](https://github.com/RevatureSFNTraining/Project_2_Unity/wiki/October-5,-2021)
 * [October 4, 2021](https://github.com/RevatureSFNTraining/Project_2_Unity/wiki/October-4,-2021)
